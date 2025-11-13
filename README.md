@@ -26,7 +26,7 @@ The robot uses sensors and a **flood-fill algorithm** to explore, map, and solve
 - One ball caster keeps balance and allows smooth turns.
 ---
 ### 🔌 H-Bridge Motor Driver – L298N
-![L298N Driver](images/H-Bridge Motor Driver – L298N.jpg)
+![L298N Driver](images/H-Bridge-Motor-Driver-L298N.jpg)
 - Controls the direction and speed of both motors.  
 - Connects the ESP32 to the motors safely.
 ---
