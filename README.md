@@ -24,21 +24,21 @@ The robot uses sensors and a **flood-fill algorithm** to explore, map, and solve
 ---
 
 ### ⚡ DC Motors with Encoders
-![DC Motors with Encoders](image-link-here)
+![DC Motors with Encoders](images/dc-motors.jpg)
 - Two DC motors move the robot and measure distance through encoders.
 - Provide accurate speed and position control.
 
 ---
 
 ### 🛞 2 DC Wheels + 1 Ball Caster
-![Wheels and Caster](image-link-here)
+![Wheels and Caster](images/wheels-caster.jpg)
 - Two powered wheels control motion.
 - One ball caster keeps balance and allows smooth turns.
 
 ---
 
 ### 🔌 H-Bridge Motor Driver – L298N
-![L298N Driver](image-link-here)
+![L298N Driver](images/H-Bridge Motor Driver – L298N.jpg)
 - Controls the direction and speed of both motors.  
 - Connects the ESP32 to the motors safely.
 
