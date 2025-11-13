@@ -31,17 +31,17 @@ The robot uses sensors and a **flood-fill algorithm** to explore, map, and solve
 - Connects the ESP32 to the motors safely.
 ---
 ### 📡 Infrared (IR) Sensors
-![IR Sensors](images/Infrared (IR) Sensors.jpg)
+![IR Sensors](images/IRSensors.jpg)
 - Detect walls and obstacles by measuring reflected infrared light.  
 - Used for close-range wall following.
 ---
 ### 🔦 LIDAR (VL53L0X) Sensor
-![LIDAR Sensor](images/LIDAR (VL53L0X) Sensor.jpg)
+![LIDAR Sensor](images/VL53L0X.jpg)
 - Measures accurate distances using laser light.  
 - Helps the robot map and identify open paths in the maze.
 ---
 ### 🔋 Voltage Regulator
-![Voltage Regulator](images/Voltage Regulator.jpg)
+![Voltage Regulator](images/VoltageRegulator.jpg)
 - Keeps the power stable for all components.  
 - Protects sensors and microcontroller from voltage drops.
 ---
