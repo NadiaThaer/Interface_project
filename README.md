@@ -17,7 +17,7 @@ The robot uses sensors and a **flood-fill algorithm** to explore, map, and solve
 ## ⚙️ Hardware Components
 
 ### 🧠 Microcontroller – ESP32
-![ESP32](image-link-here)
+![ESP32](images/esp32.jpg)
 - Main controller that processes sensor data and controls motor actions.
 - Provides Wi-Fi and Bluetooth support for easy programming and debugging.
 
