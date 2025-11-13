@@ -49,7 +49,7 @@ The robot uses sensors and a **flood-fill algorithm** to explore, map, and solve
 
 ### 📡 Infrared (IR) Sensors
 <p align="center">
-  <img src="images/Infrared-IR-Sensors.jpg" alt="IR Sensors" width="400"/>
+  <img src="images/IRSensors.jpg" alt="IR Sensors" width="400"/>
 </p>
 
 - Detect walls and obstacles by measuring reflected infrared light.  
@@ -58,7 +58,7 @@ The robot uses sensors and a **flood-fill algorithm** to explore, map, and solve
 
 ### 🔦 LIDAR (VL53L0X) Sensor
 <p align="center">
-  <img src="images/LIDAR-VL53L0X-Sensor.jpg" alt="LIDAR Sensor" width="400"/>
+  <img src="images/VL53L0X.jpg" alt="LIDAR Sensor" width="400"/>
 </p>
 
 - Measures accurate distances using laser light.  
@@ -67,7 +67,7 @@ The robot uses sensors and a **flood-fill algorithm** to explore, map, and solve
 
 ### 🔋 Voltage Regulator
 <p align="center">
-  <img src="images/Voltage-Regulator.jpg" alt="Voltage Regulator" width="400"/>
+  <img src="images/VoltageRegulator.jpg" alt="Voltage Regulator" width="400"/>
 </p>
 
 - Keeps the power stable for all components.  
