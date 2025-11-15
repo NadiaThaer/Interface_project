@@ -18,14 +18,14 @@ It guarantees reaching the exit in **simply-connected mazes** (no isolated walls
 
 ## 🖼️ Example 1 — Left-Hand Rule
 
+## 🖼️ Example 1 — Left-Hand Rule
+
 <p align="center">
   <img src="https://github.com/NadiaThaer/Interface_project/blob/main/images/LR_3.png" width="420"/>
 </p>
 
 <p align="center">
-  <video width="600" controls>
-    <source src="https://raw.githubusercontent.com/NadiaThaer/Interface_project/main/images/LR_EX_3.mp4" type="video/mp4">
-  </video>
+  <img src="https://github.com/NadiaThaer/Interface_project/blob/main/images/LR_EX_3.gif" width="600"/>
 </p>
 
 ---
