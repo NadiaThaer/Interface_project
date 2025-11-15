@@ -23,7 +23,9 @@ It guarantees reaching the exit in **simply-connected mazes** (no isolated walls
 </p>
 
 <p align="center">
-  <a href="https://github.com/NadiaThaer/Interface_project/blob/main/images/LR_EX_3.mp4">🎥 </a>
+  <video width="600" controls>
+    <source src="https://raw.githubusercontent.com/NadiaThaer/Interface_project/main/images/LR_EX_3.mp4" type="video/mp4">
+  </video>
 </p>
 
 ---
