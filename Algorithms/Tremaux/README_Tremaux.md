@@ -46,10 +46,6 @@ This helps visually understand the solving pattern inside the simulator.
 Below are 5 different maze tests.  
 Each test includes a screenshot + statistics collected by the simulator.
 
-> 📌 **ملاحظة:**  
-> الآن كل الكيسز فاضية…  
-> ابعتلي كل صورة وقراءات الـ distance/turns/score، وأنا بعبّيها وحدة وحدة داخل هذا الـ README.
-
 ---
 
 ## 🧩 **Case 1 — Maze A**
