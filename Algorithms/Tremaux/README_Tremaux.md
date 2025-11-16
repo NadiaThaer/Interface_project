@@ -82,7 +82,7 @@ unproductive paths while narrowing toward the optimal solution.
 ## 🧩 **Case 2 — Maze B (Stuck / Loop Case)**
 
 **Image:**  
-![Maze B](docs/maze-b.png)
+![Maze B](../../images/maze-b.png)
 
 **Stats:**  
 - **Total Distance:** 5612  
@@ -137,7 +137,7 @@ As a result:
 ## 🧩 **Case 3 — Maze C**
 
 **Image:**  
-![Maze C](docs/maze-c.png)
+![Maze C](../../images/maze-c.png)
 
 **Stats:**  
 - **Best Run Distance:** 596  
@@ -185,7 +185,7 @@ backtracking can naturally guide the solver toward the optimal path.
 ## 🧩 **Case 4 — Maze D (Another Loop Behavior)**
 
 **Image:**  
-![Maze D](docs/maze-d.png)
+![Maze D](../../images/maze-d.png)
 
 **Stats:**  
 - **Total Distance:** 1414  
@@ -241,7 +241,7 @@ but here the behavior is slightly more subtle than in Case 2.
 ## 🧩 **Case 5 — Maze E**
 
 **Image:**  
-![Maze E](docs/maze-e.png)
+![Maze E](../../images/maze-e.png)
 
 **Stats:**  
 - **Best Run Distance:** 432  
