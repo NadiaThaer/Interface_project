@@ -51,7 +51,7 @@ Each test includes a screenshot + statistics collected by the simulator.
 ## 🧩 **Case 1 — Maze A**
 
 **Image:**  
-![Maze A](docs/maze-a.png)
+![Maze A](../../images/maze-a.png)
 
 **Stats:**  
 - **Best Run Distance:** 316  
